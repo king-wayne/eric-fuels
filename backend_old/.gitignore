@@ -1,0 +1,14 @@
+/.env
+/vendor
+/node_modules
+/storage/*.key
+/.idea
+/.vscode
+/public/hot
+/public/storage
+/storage/app/public
+/storage/framework/cache/data
+/storage/framework/sessions
+/storage/framework/testing
+/storage/framework/views
+/bootstrap/cache/*.php

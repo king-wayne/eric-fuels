@@ -1,0 +1,10 @@
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache
+.pub
+.idea/
+.vscode/
+android/.gradle
+**/generated_plugin_registrant.dart
